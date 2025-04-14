@@ -1,4 +1,3 @@
-Welcome to the CertifiCat-PS wiki!
 # CertifiCat-PS
 
 ## Overview
