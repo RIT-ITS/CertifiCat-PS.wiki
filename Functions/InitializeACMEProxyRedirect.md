@@ -25,7 +25,7 @@ This function takes the following actions:
  - Checks for (and creates, if needed) a Site binding for HTTP/port 80
 
 >>>
-:warning: **Warning:** This function cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](GettingStarted/systemRequirements#powershell-requirements) section in the System Requirements page.
+:warning: **Warning:** This function cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](systemRequirements#powershell-requirements) section in the System Requirements page.
 
 If the function detects that it is being used in a PowerShell 7+ console, it will suspend, and output a command that can be run in a legacy PowerShell console instead.
 >>>
@@ -163,7 +163,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | URLRewriteDownloadURL | The URL from where the URL Rewrite module was downloaded (if needed) |
 | URLRewriteExpectedHash | The expected hash of the URL Rewrite module (if needed) |
