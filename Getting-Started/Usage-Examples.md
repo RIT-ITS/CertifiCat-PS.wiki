@@ -3,7 +3,7 @@
 
 
 # Background
-This page serves as a very high level getting started guide on obtaining certificates for a few common scenarios. The steps below are to be used *interactively*, however, they can be built into a PowerShell script when automation is desired. For more information, see [[System Requirements](Getting-Started/System-Requirements) and [Sample Automation Scripts](Getting-Started/Sample-Automation-Scripts).
+This page serves as a very high level getting started guide on obtaining certificates for a few common scenarios. The steps below are to be used *interactively*, however, they can be built into a PowerShell script when automation is desired. For more information, see [[System Requirements](System-Requirements) and [Sample Automation Scripts](Sample-Automation-Scripts).
 
 # Usage Steps
 As an administrator, I need to:
