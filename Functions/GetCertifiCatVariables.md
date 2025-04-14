@@ -1,7 +1,3 @@
----
-title: Get-CertifiCatVariables
----
-
 ## Synopsis
 Enumerates and displays all of the default CertifiCat-PS variables, used for verification and validation purposes. 
 
