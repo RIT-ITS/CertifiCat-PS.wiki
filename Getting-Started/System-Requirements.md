@@ -76,12 +76,12 @@ While CertifiCat allows for a limited number of HTTP redirects as part of the ch
 
 
 ## :point_right: Certificates for Multiple Servers / Server Farms
-When renewing certificates for a pool of servers, a single certificate is requested from a primary server, containing SANs for each of the remaining servers in the pool / cluster. This request is made from a single "primary" server, and, using the [`Initialize-ExistingACMECertificate`](../Functions/initializeExistingACMECertificate) function, the secondary servers can be updated. For more information, see [../Getting-Started/Usage-Examples].
+When renewing certificates for a pool of servers, a single certificate is requested from a primary server, containing SANs for each of the remaining servers in the pool / cluster. This request is made from a single "primary" server, and, using the [`Initialize-ExistingACMECertificate`](initializeExistingACMECertificate) function, the secondary servers can be updated. For more information, see [../Getting-Started/Usage-Examples].
 
 The following considerations need to be made both when making the initial request for a SAN certificate, and in making the updates on the remaining servers:
 
 ### Remote Server / WinRM Access
-In order to remotely copy the new certificate to the secondary nodes, and execute the [`Initialize-ExistingACMECertificate`](../Functions/initializeExistingACMECertificate) function, the primary node will need to be able to access the other servers via WinRM.
+In order to remotely copy the new certificate to the secondary nodes, and execute the [`Initialize-ExistingACMECertificate`](initializeExistingACMECertificate) function, the primary node will need to be able to access the other servers via WinRM.
 
 In addition to having firewall access, the biggest consideration to make is which user will be executing the functions. When run interactively, this is the user logged into the main server. However, when a script is scheduled to run via the Task Scheduler, you must consider the run-as user.
 
@@ -101,7 +101,7 @@ There are multiple methods that _could_ be used to address this:
 - Use the official Posh-ACME module to generate the necessary challenge validation files, and copy them to the secondary servers, hosting them on the server as appropriate. This requires additional work to generate the files, configure IIS, copy the files, and then send a separate request to the ACME server that the environment is "ready" for validation. For more information on this technique, see the [Posh-ACME Custom Challenge Validation](https://poshac.me/docs/v4/Guides/Custom-Challenge-Validation/) instructions.
 - Proxy or forward the requests from the secondary nodes to the primary node, which will respond with the correct challenge file
 
-While either option can be used, the CertifiCat-PS module provides a function, [`Initialize-ACMEProxyRedirect`](../Functions/initializeACMEProxyRedirect), which can be used in cases where the secondary servers are running IIS, to proxy these requests. 
+While either option can be used, the CertifiCat-PS module provides a function, [`Initialize-ACMEProxyRedirect`](initializeACMEProxyRedirect), which can be used in cases where the secondary servers are running IIS, to proxy these requests. 
 
 Consider the following example for an overview of the challenge authorization process in an environment with multiple servers:
 ``` mermaid
