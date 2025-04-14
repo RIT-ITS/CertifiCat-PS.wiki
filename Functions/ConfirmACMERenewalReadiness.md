@@ -16,9 +16,9 @@ Confirm-ACMERenewalReadiness  [-DomainName <String>]
 ## Description
 Queries for certificates in a variety of manners in order to determine if a new renewal order should be placed. Certificates that are found that expire 14 or more days in the future are determined to be "not ready" for renewal. 
 
-This function is primarily called as part of the [`Initialize-NewACMECertificate`](Functions/initializeNewAcmeCertificate) function, but can also be called directly in cases where an administrator wishes to only verify certificate expiry.
+This function is primarily called as part of the [`Initialize-NewACMECertificate`](initializeNewAcmeCertificate) function, but can also be called directly in cases where an administrator wishes to only verify certificate expiry.
 
-When this command is run directly, output is returned informationally; when the command is run as part of the [`Initialize-NewACMECertificate`](Functions/initializeNewAcmeCertificate) function, the result can (depending on configuration) block the new ACME certificate from being requested.
+When this command is run directly, output is returned informationally; when the command is run as part of the [`Initialize-NewACMECertificate`](initializeNewAcmeCertificate) function, the result can (depending on configuration) block the new ACME certificate from being requested.
 
 >>>
 :warning: **Warning:** Certain parameter combinations cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](GettingStarted/systemRequirements#powershell-requirements) section in the System Requirements page.
@@ -157,7 +157,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | Bindings | If the RenewalMethod is `IIS`, this will populate with an array of Web Binding objects that can be further analyzed. See [Get-WebBinding](https://learn.microsoft.com/en-us/powershell/module/webadministration/get-webbinding?view=windowsserver2022-ps). |
 | Certificates | Depending on the RenewalMethod chosen, this will be an array of either PoshACME.PACertificate objects (if the RenewalMethod = PA), or System.Security.Cryptography.X509Certificates.X509Certificate2 objects if the RenewalMethod is IIS or Directory. These objects can be further analyzed as needed |
@@ -168,7 +168,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | debugMode | String indicating the logging mode (i.e. EVT, File, or Both) |
 
 ## Related Links
- - [Initialize-NewACMECertificate](Functions/initializeNewAcmeCertificate)
+ - [Initialize-NewACMECertificate](initializeNewAcmeCertificate)
  - [Posh-ACME: Get-PACertificate](https://poshac.me/docs/v4/Functions/Get-PACertificate/)
  - [Background on IIS in PowerShell 7](https://github.com/PowerShell/PowerShellModuleCoverage/issues/14)
  - [Get-WebBinding](https://learn.microsoft.com/en-us/powershell/module/webadministration/get-webbinding?view=windowsserver2022-ps)
