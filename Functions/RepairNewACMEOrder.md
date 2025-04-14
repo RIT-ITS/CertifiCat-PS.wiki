@@ -13,14 +13,14 @@ Repair-NewACMEOrder  [-MainDomain <string>]
 ```
 
 ## Description
-In certain situations, Sectigo may take an extended period of time (more than 60 seconds) to issue a new certificate. When this happens, the Posh-ACME [`New-PACertificate`](https://poshac.me/docs/v4/Functions/New-PACertificate/) command, which is run by our [`Initialize-NewACMECertificate`](initializeNewAcmeCertificate.md) function will timeout, and any downstream actions will suspend.
+In certain situations, Sectigo may take an extended period of time (more than 60 seconds) to issue a new certificate. When this happens, the Posh-ACME [`New-PACertificate`](https://poshac.me/docs/v4/Functions/New-PACertificate/) command, which is run by our [`Initialize-NewACMECertificate`](initializeNewAcmeCertificate) function will timeout, and any downstream actions will suspend.
 
 This function will analyze the current ACME order and, as long as the status is "valid," will attempt to complete the order, obtain the certificate, and perform any additional downstream steps that may be needed. 
 
 >:label: Note that any downstream steps are based on the parameters specified in this function, rather than those that may have been specified when `Initialize-NewACMECertificate` was initially run.
 
 >>>
-:warning: **Warning:** Certain parameter combinations cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](../GettingStarted/systemRequirements.md#powershell-requirements) section in the System Requirements page.
+:warning: **Warning:** Certain parameter combinations cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](system-Requirements#computer-powershell-requirements) section in the System Requirements page.
 
 If the function detects that it is being used in a PowerShell 7+ console, it will suspend, and output a command that can be run in a legacy PowerShell console instead. See the Parameters list below for affected parameters and parameter values (generically, this applies to anything related to IIS or bindings).
 >>>
@@ -62,7 +62,7 @@ Required: False
 ```
 
 >>>
-:warning: **Warning:** The switch cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](../GettingStarted/systemRequirements.md#powershell-requirements) section in the System Requirements page.
+:warning: **Warning:** The switch cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](system-Requirements#computer-powershell-requirements) section in the System Requirements page.
 
 If the function detects this parameter value being used in a PowerShell 7+ console, it will suspend, and output a command that can be run in a legacy PowerShell console instead.
 >>>
@@ -78,7 +78,7 @@ Required: False
 ```
 
 >>>
-:warning: **Warning:** The parameter cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](../GettingStarted/systemRequirements.md#powershell-requirements) section in the System Requirements page.
+:warning: **Warning:** The parameter cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](system-Requirements#computer-powershell-requirements) section in the System Requirements page.
 
 If the function detects this parameter value being used in a PowerShell 7+ console, it will suspend, and output a command that can be run in a legacy PowerShell console instead.
 >>>
@@ -169,12 +169,12 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | Certificate| An array of certificate object that either were found to be ineligible for renewal, or the certificate that was issued new by Posh-ACME |
 | Bindings | An array of IIS binding objects that were found (either all HTTPs bindings, or only those as specified by the -BindingPorts parameter) |
 | CertificateImported | True/False indicating whether or not the certificate was successfully imported into the Windows certificate store |
-| BindingsUpdated | True/False indicating whether or not the corresponding IIS site bindings were succesfully updated or not  |
+| BindingsUpdated | True/False indicating whether or not the corresponding IIS site bindings were successfully updated or not  |
 | StoreLocation | The Windows Certificate Store location into which the new certificate was imported |
 | StoreName | he Windows Certificate Store location into which the new certificate was imported |
 | PFXPath | The full path to the PFX file that was imported  |
