@@ -85,7 +85,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | PAHome | A string containing the Posh-ACME home directory |
 | PAHomeUpdated | A boolean indicating whether or not the POSHACME_HOME environment variable was updated or not | 
