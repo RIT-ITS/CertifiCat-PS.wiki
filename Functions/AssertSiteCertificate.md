@@ -1,7 +1,3 @@
----
-title: Assert-SiteCertificate
----
-
 :star2: **Note:** This function was added in version **24.9.19.1** of the RIT-ACME module.
 
 ## Synopsis
