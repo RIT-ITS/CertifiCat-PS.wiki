@@ -4,7 +4,7 @@ There are a significant number of ways in which the CertifiCat-PS module can be 
 To help administrators to jumpstart their use of CertifiCat-PS, several sample implementation scripts are included which can be used in whole, or part, to renew certificates for a variety of scenarios.
 
 ## Sample Scripts
-All of the sample files listed below are included when installing CertifiCat-PS, and are located in the `.\Samples` directory of the module's installation directory. For convenience, a function called [Copy-CertifiCatSamples](Functions/CopyCertificatSamples) is available to quickly copy all sample files to a particular directory, without needing to search for the module itself.
+All of the sample files listed below are included when installing CertifiCat-PS, and are located in the `.\Samples` directory of the module's installation directory. For convenience, a function called [Copy-CertifiCatSamples](CopyCertificatSamples) is available to quickly copy all sample files to a particular directory, without needing to search for the module itself.
 
 ### Single Server - Custom Application - Using Certificate File
 **Filename:** Custom-SingleServerUsingCertFile.ps1 
@@ -43,7 +43,7 @@ This script it intended to be used with a series of servers, running IIS, where 
 **Minimal Updates:**
 In order to implement this sample script:
 
-1. Ensure that the secondary servers (i.e. the servers which are not running the script below) are forwarding ACME challenge requests to the main server. This can be accomplished via CertifiCat-PS' [Initialize-ACMEProxyRedirect](Functions/InitializeACMEProxyRedirect) function.
+1. Ensure that the secondary servers (i.e. the servers which are not running the script below) are forwarding ACME challenge requests to the main server. This can be accomplished via CertifiCat-PS' [Initialize-ACMEProxyRedirect](InitializeACMEProxyRedirect) function.
 2. Update the "Script Variables" section, as appropriate, at the top of the script (around line 18)
 
 
