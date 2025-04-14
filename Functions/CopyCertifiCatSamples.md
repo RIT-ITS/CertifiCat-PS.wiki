@@ -1,8 +1,3 @@
----
-title: Copy-CertificatSamples
----
-
-
 ## Synopsis
 Copies the sample implementation scripts from the CertifiCat-PS module installation directory, to a directory of the user's choosing.
 
