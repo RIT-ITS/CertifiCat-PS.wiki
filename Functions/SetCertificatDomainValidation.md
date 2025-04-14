@@ -82,4 +82,4 @@ Returns a custom PowerShell object with properties about the function and the ac
 
 
 ## Related Links
- - [Updating CertifiCat-PS Default Variables](Advanced/VariableDefaults)
+ - [Updating CertifiCat-PS Default Variables](VariableDefaults)
