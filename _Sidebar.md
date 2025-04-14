@@ -1,6 +1,6 @@
 **:book: Documentation**
 
- -> [Home](/)   
+ -> [Home](https://github.com/RIT-ITS/CertifiCat-PS/wiki)   
  -> [Usage Examples](Usage-Examples)  
  -> [System Requirements](System-Requirements)  
  -> [Sample Automation Scripts](/Sample-Automation-Scripts)  
