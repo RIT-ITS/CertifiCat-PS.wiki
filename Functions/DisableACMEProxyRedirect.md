@@ -1,6 +1,6 @@
 
 ## Synopsis
-Disables the URL Rewrite Rule created by the [Initialize-ACMEProxyRedirect](Functions/InitializeACMEProxyRedirect) function on either the current server, or a remote server.
+Disables the URL Rewrite Rule created by the [Initialize-ACMEProxyRedirect](InitializeACMEProxyRedirect) function on either the current server, or a remote server.
 
 ## Syntax
 
@@ -11,7 +11,7 @@ Disable-ACMEProxyRedirect  [-TargetServer<String>]
 ```
 
 ## Description
-This function will disable the IIS URL Rewrite Rule created by the [Initialize-ACMEProxyRedirect](Functions/InitializeACMEProxyRedirect) function. By default, it assumes the rule to have been named “ACME Challenge Proxy,” however, this can be overridden. The function can be used either to enable the rule on the current server, or on an alternate server (as a means of eliminating the need to wrap the function in an Invoke-Command block).
+This function will disable the IIS URL Rewrite Rule created by the [Initialize-ACMEProxyRedirect](InitializeACMEProxyRedirect) function. By default, it assumes the rule to have been named “ACME Challenge Proxy,” however, this can be overridden. The function can be used either to enable the rule on the current server, or on an alternate server (as a means of eliminating the need to wrap the function in an Invoke-Command block).
 
 >>>
 :warning: **Warning:** This function cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](Getting-Started/system-Requirements#computer-powershell-requirements) section in the System Requirements page.
@@ -124,5 +124,5 @@ Returns a custom PowerShell object with properties about the function and the ac
 
 
 ## Related Links
- - [Initialize-ACMEProxyRedirect](Functions/InitializeACMEProxyRedirect)
+ - [Initialize-ACMEProxyRedirect](InitializeACMEProxyRedirect)
  - [Background on IIS in PowerShell 7](https://github.com/PowerShell/PowerShellModuleCoverage/issues/14)
