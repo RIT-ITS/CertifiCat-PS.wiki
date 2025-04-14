@@ -121,7 +121,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | EnvironmentSetupSuccessfully | True/False indicating whether the environment was set up successfully. |
 | PoshACMEAccount | The actual Posh-ACME account object that was set up (or found) on the server. See [`New-PAAccount`](https://poshac.me/docs/v4/Functions/New-PAAccount/) |
