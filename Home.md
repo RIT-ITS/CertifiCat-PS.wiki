@@ -14,7 +14,7 @@ CertifiCat-PS extends Posh-ACME in a number of ways, including:
 - Performing optional validation on all SANs in a certificate request to ensure that they comport with an organization's domain names
 
 ## License
-CertifiCat-PS is licensed under the Apache 2.0 license (see [License](license)).
+CertifiCat-PS is licensed under the Apache 2.0 license.
 
 ## Getting Help
 Use the GitHub issues feature if you encounter a bug or have questions. We’ll do our best to provide answers.
