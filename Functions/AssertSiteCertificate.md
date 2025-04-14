@@ -1,5 +1,3 @@
-:star2: **Note:** This function was added in version **24.9.19.1** of the RIT-ACME module.
-
 ## Synopsis
 Performs a TCP connection to a target host on a specific port to obtain the TLS certificate being used to secure the connection. This allows an administrator to programmatically verify that a new certificate was installed as expected.
 
