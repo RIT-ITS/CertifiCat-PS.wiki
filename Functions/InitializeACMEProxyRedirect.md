@@ -25,7 +25,7 @@ This function takes the following actions:
  - Checks for (and creates, if needed) a Site binding for HTTP/port 80
 
 >>>
-:warning: **Warning:** This function cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](systemRequirements#powershell-requirements) section in the System Requirements page.
+:warning: **Warning:** This function cannot be run on versions of PowerShell above 6 at this time. For more information, see the [PowerShell Requirements](system-Requirements#powershell-requirements) section in the System Requirements page.
 
 If the function detects that it is being used in a PowerShell 7+ console, it will suspend, and output a command that can be run in a legacy PowerShell console instead.
 >>>
@@ -177,7 +177,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | debugMode | String indicating the logging mode (i.e. EVT, File, or Both) |
 
 ## Related Links
- - [Initialize-NewACMECertificate](initializeNewAcmeCertificate.md)
+ - [Initialize-NewACMECertificate](initializeNewAcmeCertificate)
  - [Posh-ACME: Get-PACertificate](https://poshac.me/docs/v4/Functions/Get-PACertificate/)
  - [Background on IIS in PowerShell 7](https://github.com/PowerShell/PowerShellModuleCoverage/issues/14)
  - [Get-WebBinding](https://learn.microsoft.com/en-us/powershell/module/webadministration/get-webbinding?view=windowsserver2022-ps)
