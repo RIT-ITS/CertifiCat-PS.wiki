@@ -70,4 +70,4 @@ Returns a custom PowerShell object with properties about the function and the ac
 
 
 ## Related Links
- - [Modifying Default CertifiCat-PS Variables](Advanced/VariableDefaults)
+ - [Modifying Default CertifiCat-PS Variables](VariableDefaults)
