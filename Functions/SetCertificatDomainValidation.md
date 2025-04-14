@@ -1,9 +1,5 @@
----
-title: Set-CertifiCatDomainValidation
----
-
 ## Synopsis
-Allows a user to specify the regular expression pattern that is used when validating domains that are specified as part of the [Initialize-NewACMECertificate](Functions/InitializeNewACMECertificate) function.
+Allows a user to specify the regular expression pattern that is used when validating domains that are specified as part of the [Initialize-NewACMECertificate](InitializeNewACMECertificate) function.
 
 ## Syntax
 
@@ -77,7 +73,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 | RunningPSVersion | The version of the PowerShell console used to run the function|
 | PS5Command | A full string containing the commands needed to run the same command in PowerShell 5 |
 | FunctionArguments | A list of the arguments passed to the function |
-| FunctionSuccess | True/False indivcating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
+| FunctionSuccess | True/False indicating if the function succeeded. When false, this typically indicates a larger issue (e.g. no admin rights, etc) |
 | Errors | A string containing details about any errors that were encountered |
 | domainPattern | The regular expression pattern that was used as the value of the environmental variable | 
 | debugEnabled | Boolean indicating whether debug logging was enabled | 
