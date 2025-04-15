@@ -106,39 +106,39 @@ While either option can be used, the CertifiCat-PS module provides a function, [
 Consider the following example for an overview of the challenge authorization process in an environment with multiple servers:
 ``` mermaid
 flowchart
-  A(1. Start: Primary Server
+  A(Start: Primary Server
   Submits Order);
 
-  B[2. ACME Server Queries 
+  B[ACME Server Queries 
   Main Domain for
   Challenge Token];
 
-  C[3. Primary Server Responds
+  C[Primary Server Responds
   With Challenge Token];
 
-  D{4. ACME Server 
+  D{ACME Server 
   Validates Response};
 
   E([Authorization and 
   Order Fail]);
   
-  G[5. ACME Server Queries 
+  G[ACME Server Queries 
   Next Domain in List
   for Challenge Token];
 
-  H[6. Secondary Server Forwards 
+  H[Secondary Server Forwards 
   Request to Primary Server];
 
-  I[7. Primary Server Responds 
+  I[Primary Server Responds 
   With Challenge Token];
 
-  J{8. ACME Server 
+  J{ACME Server 
   Validates Response};
 
-  K{9. More Domains 
+  K{More Domains 
   To Validate?};
 
-  L([10. Authorization Succeeds - 
+  L([Authorization Succeeds - 
   Order Continues]);
 
   A --> B;
