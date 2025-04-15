@@ -69,7 +69,7 @@ Copy-CertifiCatSamples -outputDirectory "c:\certificat-ps\samples"
  
 ## Where Can I Find More Information?
 
-For a walkthrough of the most common scenarios, without the use of the sample scripts, see the [Usage Examples](Getting-Started/Usage-Examples) page.
+For a walkthrough of the most common scenarios, without the use of the sample scripts, see the [Usage Examples](Usage-Examples) page.
 
 For more detailed information and documentation, see any of the following pages:
 - [System Requirements](System-Requirements): Details on requirements for the use of the RIT ps-acme module (and Posh-ACME in general).
