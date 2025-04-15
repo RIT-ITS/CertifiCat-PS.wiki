@@ -34,7 +34,7 @@ Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com/directory 
 ``` pwsh
 Initialize-NewACMECertificate -DomainList myServer.example.com -UpdateBindings -SkipDomainValidation
 ```
-ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page] (InitializeNewACMECertificate#-skipdomainvalidation).
+ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page](InitializeNewACMECertificate#-skipdomainvalidation).
 
 8. Query the server to confirm that the new certificate is being presented:
 ```pwsh
@@ -78,7 +78,7 @@ Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com/directory 
 ``` pwsh
 $newCert = Initialize-NewACMECertificate -DomainList serverA.example.com, serverB.example.com, serverC.example.com, serviceLoadBalancerName.example.com -UpdateBindings -SkipDomainValidation
 ```
-ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page] (InitializeNewACMECertificate#-skipdomainvalidation).
+ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page](InitializeNewACMECertificate#-skipdomainvalidation).
 
 12. Copy the newly issued certificate to the secondary servers, import it, and update the IIS bindings:
 ```pwsh
@@ -140,7 +140,7 @@ Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com/directory 
 ``` pwsh
 Initialize-NewACMECertificate -DomainList myServer.example.com -StoreName My -SkipDomainValidation
 ```
-ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page] (InitializeNewACMECertificate#-skipdomainvalidation).
+ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page](InitializeNewACMECertificate#-skipdomainvalidation).
 
 8. Review the LocalMachine\Personal store to ensure that the new certificate is available:
 ``` pwsh
@@ -175,7 +175,7 @@ Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com/directory 
 ``` pwsh
 $newCert = Initialize-NewACMECertificate -DomainList myServer.example.com -SkipImport -SkipDomainValidation
 ```
-ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page] (InitializeNewACMECertificate#-skipdomainvalidation).
+ℹ️ **Note:** The `-SkipDomainValidation` parameter prevents CertifiCat-PS from ensuring that you have provided valid domains in your list, based on your organizations domain names. By default, the module looks for domains matching `(.)*.rit.edu`, however, this can be updated - for more information, see [this page](InitializeNewACMECertificate#-skipdomainvalidation).
 
 8. Change into the directory where the certificate's key material has been copied:
 ``` pwsh
