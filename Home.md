@@ -72,8 +72,8 @@ Copy-CertifiCatSamples -outputDirectory "c:\certificat-ps\samples"
 For a walkthrough of the most common scenarios, without the use of the sample scripts, see the [Usage Examples](Getting-Started/Usage-Examples) page.
 
 For more detailed information and documentation, see any of the following pages:
-- [System Requirements](Getting-Started/System-Requirements): Details on requirements for the use of the RIT ps-acme module (and Posh-ACME in general).
-- [Sample Automation Scripts](Getting-Started/Sample-Automation-Scripts): Information about the sample scripts available in this repository.
-- [Debug Logging](Advanced/Debugging)
-- [Modifying Module Default Variables](Advanced/VariableDefaults)
+- [System Requirements](System-Requirements): Details on requirements for the use of the RIT ps-acme module (and Posh-ACME in general).
+- [Sample Automation Scripts](Sample-Automation-Scripts): Information about the sample scripts available in this repository.
+- [Debug Logging](Debugging)
+- [Modifying Module Default Variables](VariableDefaults)
 - Documentation on each function in the module, accessible via the wiki sidebar
