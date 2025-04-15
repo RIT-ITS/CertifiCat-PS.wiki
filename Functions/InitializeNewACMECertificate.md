@@ -316,7 +316,7 @@ Returns a custom PowerShell object with properties about the function and the ac
 
 
 ## Related Links
- - [Initialize-NewACMECertificate](initializeNewAcmeCertificate.md)
+ - [Initialize-NewACMECertificate](initializeNewAcmeCertificate)
  - [Posh-ACME: Get-PACertificate](https://poshac.me/docs/v4/Functions/Get-PACertificate/)
  - [Background on IIS in PowerShell 7](https://github.com/PowerShell/PowerShellModuleCoverage/issues/14)
  - [Get-WebBinding](https://learn.microsoft.com/en-us/powershell/module/webadministration/get-webbinding?view=windowsserver2022-ps)
