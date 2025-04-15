@@ -1,6 +1,3 @@
----
-title: Module Variable Default Values
----
 # Module Variable Default Values
 One of the guiding principals for the CertifiCat-PS module is to avoid the use of hard-coded strings, particularly when it comes to setting default values for function parameters.
 
