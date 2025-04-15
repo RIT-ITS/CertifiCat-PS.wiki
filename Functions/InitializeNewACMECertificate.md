@@ -207,7 +207,7 @@ Required: False
 ```
 
 ### -SkipDomainValidation
-By default, the function will review all of the domains specified in the `-DomainList` and throw an exception if any do not match a known domain pattern (by default, this being `.rit.edu`). This switch allows this check to be bypassed. 
+By default, the function will review all of the domains specified in the `-DomainList` and throw an exception if any do not match a known domain pattern (by default, this being `(.)*.rit.edu`). This switch allows this check to be bypassed. Users can also change the domain validation pattern using the [Set-CertifiCatDomainValidation](SetCertificatDomainValidation) function.
 
 ```
 Type: String
