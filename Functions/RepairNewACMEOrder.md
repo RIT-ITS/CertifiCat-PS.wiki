@@ -126,7 +126,7 @@ When the `-SkipCentralize` parameter is omitted, this directory specifies where 
 ```
 Type: String
 Position: Named
-Default Value:  c:\its\certs\posh-acme\<main domain>\<date as: MM-dd-yyyy-HH-mm-ss>
+Default Value: %PROGRAMDATA%\certificat-ps\certificates\<main domain>\<date as: MM-dd-yyyy-HH-mm-ss>
 Required: False
 ```
 
