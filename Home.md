@@ -44,7 +44,7 @@ Install-Module CertifiCat-PS -Scope AllUsers
 - Creating a local account based on the account key and ID obtained in step 1
 
 ```pwsh
-Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com -PAUserID "My-ACME-Account-ID" -PAUserKey "My-ACME-Account-Key"
+Initialize-ACMEEnvironment -ACMEServer https://certificat.example.com/directory -PAUserID "My-ACME-Account-ID" -PAUserKey "My-ACME-Account-Key"
 ```
 
 4. Extract the sample scripts that ship with the CertifiCat-PS module to an appropriate directory
